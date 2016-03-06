@@ -3,13 +3,14 @@
 ## Under starting path directory
 <ul>
 <li>package.json: contains the package info.</li>
+<li>English-To-Emoji.js: a module I built to translate english to emojis, see <a target="_blank" href="https://github.com/xuezhma/English-To-Emoji">its own repo</a>.
 <li>server.js: contains the server, web sockets, RESTFul APIs, etc.</li>
 <li>moment-example.js: just examples of using moment.js</li>
 <li>.gitignore: ignored the modules which can be download with 'npm install'</li>
 <li>readme.md: contains general information on this project.</li>
 </ul>
  
-## Under path: Public/css/js/fonts/images:
+## Under path: Public/ css, js, fonts, images:
 <li>Third party libraries and some of my own. They are very **UNLIKELY TO BE MODIFIED** at all in the future.</li>
 
 ## Under path: Public: 
